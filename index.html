@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Excel &amp; Sheets Formula Explainer | Uo</title>
+<meta name="description" content="Paste an Excel or Google Sheets formula to beautify it, list each function in plain English, and check brackets. Runs in your browser — nothing is uploaded." />
+<meta name="robots" content="index,follow" />
+<link rel="canonical" href="https://kkkkkkooo999-cyber.github.io/excel-formula-explainer/" />
+<meta property="og:title" content="Excel &amp; Sheets Formula Explainer | Uo Automation Lab" />
+<meta property="og:description" content="Beautify a spreadsheet formula, see a plain-English function list, and check brackets. Private and client-side. Unofficial — not affiliated with Microsoft or Google." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://kkkkkkooo999-cyber.github.io/excel-formula-explainer/" />
+<meta name="twitter:card" content="summary" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Excel & Sheets Formula Explainer","applicationCategory":"BusinessApplication","operatingSystem":"Any","url":"https://kkkkkkooo999-cyber.github.io/excel-formula-explainer/","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"creator":{"@type":"Organization","name":"Uo Automation Lab","url":"https://payhip.com/UoAutomationLab"},"description":"Free client-side Excel and Google Sheets formula beautifier and explainer."}
+</script>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="brand">
+    <span class="logo" aria-hidden="true">fx</span>
+    <div class="brand-text">
+      <span class="brand-name">Formula Explainer</span>
+      <span class="brand-lab">Uo Automation Lab</span>
+    </div>
+  </div>
+  <nav>
+    <a href="https://kkkkkkooo999-cyber.github.io/" class="ghlink">Tools</a>
+    <a href="https://kkkkkkooo999-cyber.github.io/excel-formula-explainer/" class="ghlink" aria-current="page">Formulas</a>
+    <a href="https://payhip.com/UoAutomationLab" class="ghlink" rel="noopener">Shop</a>
+    <a href="https://github.com/kkkkkkooo999-cyber/excel-formula-explainer" class="ghlink" rel="noopener">GitHub ↗</a>
+  </nav>
+</header>
+<main>
+  <section class="hero">
+    <h1>Excel &amp; Sheets <span class="accent">Formula Explainer</span></h1>
+    <p class="sub">Paste a formula to get clean indentation, a plain-English list of functions, and a bracket check. Everything stays in your browser.</p>
+    <p class="disclaimer">Unofficial tool. Not affiliated with, endorsed by, or connected to Microsoft or Google.</p>
+  </section>
+  <section class="card">
+    <div class="toolbar">
+      <button type="button" class="btn btn-primary" id="btn-explain">Explain</button>
+      <button type="button" class="btn" id="btn-copy">Copy formatted</button>
+      <button type="button" class="btn" id="btn-sample">Try a sample</button>
+      <button type="button" class="btn" id="btn-clear">Clear</button>
+    </div>
+    <p id="error" class="error" hidden></p>
+    <p id="ok" class="ok" hidden></p>
+    <div class="workspace">
+      <div>
+        <label class="expr-label" for="paste">Formula</label>
+        <textarea id="paste" class="paste" spellcheck="false" autocomplete="off" placeholder='=IF(A2&lt;&gt;"", VLOOKUP(A2, Sheet2!A:D, 4, FALSE), "Not found")' aria-label="Spreadsheet formula"></textarea>
+        <p class="privacy">Private by design: the formula is parsed on this page. Nothing is uploaded.</p>
+      </div>
+      <div>
+        <p class="expr-label">Formatted formula</p>
+        <pre id="pretty" class="out" tabindex="0"></pre>
+      </div>
+    </div>
+  </section>
+  <section id="report" class="card" hidden></section>
+  <aside class="cta card" aria-label="Get the AI skill pack">
+    <h2 class="cta-head">Get the AI skill pack</h2>
+    <p class="cta-body">Start with the free Excel VBA + formulas skill sample. If it helps, the full pack has the complete set of spreadsheet automation skills for your own AI agent.</p>
+    <p class="cta-actions">
+      <a class="btn btn-primary" href="https://payhip.com/b/pcsxw" rel="noopener">Free Excel sample</a>
+      <a class="btn" href="https://payhip.com/b/4FOrb" rel="noopener">Full Excel pack</a>
+    </p>
+    <p class="cta-more">Also free to try: <a href="https://payhip.com/b/6bMu7" rel="noopener">Apps Script</a>, <a href="https://payhip.com/b/BKid0" rel="noopener">Make.com</a>. Or visit the <a href="https://payhip.com/UoAutomationLab" rel="noopener">Uo Automation Lab shop</a>.</p>
+  </aside>
+  <section class="card howto">
+    <h2>How to use this</h2>
+    <p>Copy a formula from the formula bar in Excel or Google Sheets, including the leading <code>=</code> if you like, and paste it here. The formatter only changes whitespace. It does not calculate a result, and it does not replace the function help in Excel or Sheets.</p>
+    <p>Function notes cover common Excel and Google Sheets names such as IF, SUMIFS, XLOOKUP, FILTER, ARRAYFORMULA and QUERY. A name that is missing from the list is still detected; the wording just stays general. Array constants and some older MACRO-style names may not format perfectly.</p>
+    <p>Need to turn a spreadsheet export into JSON? Use the <a href="https://kkkkkkooo999-cyber.github.io/csv-json-converter/">CSV ↔ JSON converter</a>.</p>
+  </section>
+</main>
+<footer class="site-footer">
+  <p>A free tool from <a href="https://payhip.com/UoAutomationLab" rel="noopener">Uo Automation Lab</a>. Unofficial — not affiliated with Microsoft or Google.</p>
+  <p>More tools: <a href="https://kkkkkkooo999-cyber.github.io/">tool hub</a> · <a href="https://kkkkkkooo999-cyber.github.io/csv-json-converter/">CSV ↔ JSON</a> · <a href="https://kkkkkkooo999-cyber.github.io/json-blueprint-viewer/">JSON / blueprints</a> · <a href="https://kkkkkkooo999-cyber.github.io/cron-expression-explainer/">cron explainer</a> · <a href="https://kkkkkkooo999-cyber.github.io/invoice-generator/">invoice generator</a></p>
+  <p class="attr">Original formatter and explainer by Uo Automation Lab, MIT License. See LICENSE in this repository.</p>
+</footer>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
